@@ -29,4 +29,12 @@ Redirect /doc/sample-ngircd.conf https://github.com/ngircd/ngircd/blob/master/do
 Redirect /doc/FAQ.txt https://github.com/ngircd/ngircd/blob/master/doc/FAQ.md
 Redirect /doc/SSL.txt https://github.com/ngircd/ngircd/blob/master/doc/SSL.md
 Redirect /doc/Contributing.txt https://github.com/ngircd/ngircd/blob/master/CONTRIBUTING.md
+Redirect /doc/Bopm.txt https://github.com/ngircd/ngircd/blob/master/doc/Hopm.md
+Redirect /doc/Capabilities.txt https://github.com/ngircd/ngircd/blob/master/doc/Capabilities.md
+Redirect /doc/HowToRelease.txt https://github.com/ngircd/ngircd/blob/master/doc/HowToRelease.md
+Redirect /doc/Modes.txt https://github.com/ngircd/ngircd/blob/master/doc/Modes.md
+Redirect /doc/PAM.txt https://github.com/ngircd/ngircd/blob/master/doc/PAM.md
+Redirect /doc/Protocol.txt https://github.com/ngircd/ngircd/blob/master/doc/Protocol.md
+Redirect /doc/RFC.txt https://github.com/ngircd/ngircd/blob/master/doc/RFC.md
+Redirect /doc/Services.txt https://github.com/ngircd/ngircd/blob/master/doc/Services.md
 Redirect /doc/ https://github.com/ngircd/ngircd/blob/master/doc/
